@@ -1,0 +1,58 @@
+import { Product } from "@/types";
+
+export const products: Product[] = [
+  {
+    id: 1,
+    name: "Digital Thermometer",
+    description: "Fast and accurate digital thermometer for home use.",
+    price: 299,
+    category: "Diagnostics",
+    image: "https://placehold.co/300x200?text=Thermometer",
+    inStock: true,
+  },
+  {
+    id: 2,
+    name: "Blood Pressure Monitor",
+    description: "Automatic BP monitor with memory storage.",
+    price: 1499,
+    category: "Diagnostics",
+    image: "https://placehold.co/300x200?text=BP+Monitor",
+    inStock: true,
+  },
+  {
+    id: 3,
+    name: "Pulse Oximeter",
+    description: "Fingertip pulse oximeter with LED display.",
+    price: 599,
+    category: "Diagnostics",
+    image: "https://placehold.co/300x200?text=Oximeter",
+    inStock: false,
+  },
+  {
+    id: 4,
+    name: "Surgical Gloves (Pack of 50)",
+    description: "Latex-free disposable surgical gloves.",
+    price: 399,
+    category: "PPE",
+    image: "https://placehold.co/300x200?text=Gloves",
+    inStock: true,
+  },
+  {
+    id: 5,
+    name: "N95 Mask (Pack of 10)",
+    description: "High filtration N95 respirator masks.",
+    price: 499,
+    category: "PPE",
+    image: "https://placehold.co/300x200?text=N95+Mask",
+    inStock: true,
+  },
+  {
+    id: 6,
+    name: "Stethoscope",
+    description: "Dual-head stethoscope for clinical use.",
+    price: 1999,
+    category: "Equipment",
+    image: "https://placehold.co/300x200?text=Stethoscope",
+    inStock: true,
+  },
+];
